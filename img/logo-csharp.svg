@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo C sharp">
+  <path fill="#9b70d2" d="M32 2 56 16v32L32 62 8 48V16z"/>
+  <path fill="#7244b7" d="M32 2v26L8 42V16z"/>
+  <path fill="#5a2c9c" d="M32 28 56 16v32L32 62 8 48v-6z"/>
+  <path fill="#32106f" d="M32 28 56 16v32L32 62z"/>
+  <path d="M37 17a17 17 0 1 0 0 30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M42 35h13M42 41h13M46 32v12M52 32v12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

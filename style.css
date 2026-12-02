@@ -1,0 +1,227 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Segoe UI Web";
+    src: url("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuropean/segoeui-regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Segoe UI Web";
+    src: url("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuropean/segoeui-semibold.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 600 900;
+    font-display: swap;
+}
+
+body {
+    background-color: #000000;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    font-family: "Segoe UI Web", "Segoe UI", sans-serif;
+    margin: 0;
+}
+
+#en-tete #description{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-top: auto;
+}
+
+#description p {
+    font-size: 1rem;
+    margin: 0 0 8px;
+    color: #dddddd;
+}
+
+#en-tete {
+    background-image: url("img/fond-etoile.png");
+    border-bottom: solid 2px #202020;
+    padding: 25px 45px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    position: static;
+    padding: 20px 45px;
+    margin-top: auto;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    border: solid 2px #aaaaaa;
+    border-radius: 8px;
+    padding: 8px 18px;
+}
+
+nav a:hover {
+    background-color: #848b9248;
+    color:#ffffff;
+}
+
+#contenu {
+    width: min(900px, calc(100% - 40px));
+    margin: 30px auto;
+}
+
+#identite h1 {
+    margin: 0 0 6px 0;
+    font-size: 1.8rem;
+}
+
+#identite p {
+    margin: 0;
+    color: #aaaaaa;
+}
+
+#qualites {
+    text-align: right;
+}
+
+#qualites p {
+    margin: 3px 0;
+    color: #cccccc;
+}
+
+#principal {
+    display: flex;
+    gap: 30px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+section {
+    padding: 40px;
+    display: flex;
+    gap: 90px;
+    flex-direction: column;
+    min-height: 80vh;
+    justify-content: center;
+}
+
+section h2 {
+    margin: 0 0 30px 0;
+    color: #5277bb;
+    font-size: 2.3rem;
+    border-bottom: solid 1px #444444;
+    padding-bottom: 6px;
+    display: flex;
+    justify-content: center;
+}
+
+section p {
+    margin: 6px 0;
+    font-size: 1.5rem;
+    color: #dddddd;
+}
+
+#grille-competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 90px;
+}
+
+.logo-competence {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+#deux-colonnes {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+#deux-colonnes div {
+    flex: 1;
+}
+
+#coordonees #texte-coordonees{
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+#texte-coordonees{
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+}
+
+#texte-langues{
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+#texte-langues pre {
+    margin: 6px 0;
+    color: #dddddd;
+    font-family: inherit;
+    font-size: 1.5rem;
+    white-space: pre-wrap;
+}
+
+#texte-exp{
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+}
+
+#texte-coordonees p{
+    display: grid;
+    grid-template-columns: 430px minmax(0, 1fr);
+    align-items: baseline;
+}
+
+#texte-langues p {
+    display: grid;
+    grid-template-columns: 430px minmax(0, 1fr);
+    align-items: baseline;
+}
+
+
+#texte-formation{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+#texte-formation p{
+    text-align: justify;
+}
+
+#loisirs p{
+    text-align: center;
+}
